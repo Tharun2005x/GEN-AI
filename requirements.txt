@@ -27,3 +27,4 @@ python-dotenv
 # Common dependencies
 pydantic
 requests
+streamlit
